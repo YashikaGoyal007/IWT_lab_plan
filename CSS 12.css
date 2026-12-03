@@ -1,0 +1,55 @@
+body { 
+
+    font-family: Arial; 
+
+    color: black; 
+
+    margin: 30px; 
+
+} 
+
+  
+
+h1 { 
+
+    text-align: center; 
+
+    color: darkblue; 
+
+    font-size: 30px; 
+
+} 
+
+  
+
+header { 
+
+    text-align: center; 
+
+} 
+
+  
+
+section { 
+
+    margin: 20px; 
+
+} 
+
+  
+
+ul { 
+
+    line-height: 2; 
+
+} 
+
+  
+
+footer { 
+
+    text-align: center; 
+
+    font-weight: bold; 
+
+} 

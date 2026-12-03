@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f0f5f4;
+        }
+        header {
+            background-color: #dcece8;
+            color: #24564b;
+            text-align: center;
+            padding: 15px;
+        }
+        nav {
+            background-color: #24564b;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+        .container {
+            display: flex;
+            gap: 15px;
+            padding: 20px;
+        }
+        .news {
+            background-color: white;
+            padding: 15px;
+            width: 33%;
+        }
+        .news h2 {
+            color: #24564b;
+        }
+        footer {
+            background-color: #24564b;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-wrap: wrap;
+            }
+            .news {
+                width: 40%;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .container {
+                flex-direction: column;
+            }
+            .news {
+                width: auto;
+            }
+            nav a {
+                display: block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DAILY NEWS</h1>
+        <p>Stay Updated, Stay Informed!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">World</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="container">
+        <div class="news">
+            <h2>World News</h2>
+            <p>Get the latest updates and important happenings from around the world.</p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>Explore recent matches, sports events and achievements of players.</p>
+        </div>
+
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>Discover new inventions, digital trends and technological developments.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Daily News Portal</p>
+    </footer>
+
+</body>
+</html>

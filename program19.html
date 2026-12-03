@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body { background: #f5f5f5; font-family: Arial; }
+        header { background: #315b80; color: white; padding: 20px; text-align: center; }
+        .box { background: white; padding: 20px; border: 1px solid #ddd; height: 100%; }
+        h3 { color: #315b80; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Student Portal</h1>
+    <p>Welcome to Your Learning Space</p>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+        <a class="navbar-brand" href="#">My Portal</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Results</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-4">
+    <h2 class="text-center mb-4">Student Dashboard</h2>
+
+    <div class="row g-3">
+
+        <div class="col-md-6">
+            <div class="box">
+                <h3>Student Details</h3>
+                <form>
+                    <label class="form-label">Student Name</label>
+                    <input type="text" class="form-control mb-3" placeholder="Enter your name">
+
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control mb-3" placeholder="Enter your email">
+
+                    <label class="form-label">Course</label>
+                    <select class="form-select mb-3">
+                        <option>Select Course</option>
+                        <option>B.Tech CSE</option>
+                        <option>BCA</option>
+                        <option>MCA</option>
+                    </select>
+
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="box">
+                <h3>My Courses</h3>
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Computer Science</h5>
+                        <p class="card-text">Learn programming and computer fundamentals.</p>
+                        <a href="#" class="btn btn-primary">View Course</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Mathematics</h5>
+                        <p class="card-text">Explore mathematical concepts and applications.</p>
+                        <a href="#" class="btn btn-primary">View Course</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer class="text-center text-white p-3" style="background: #315b80;">
+    2026 Student Portal
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

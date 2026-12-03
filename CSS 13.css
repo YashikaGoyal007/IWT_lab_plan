@@ -1,0 +1,59 @@
+body { 
+
+    font-family: Arial; 
+
+    background-color: #FFF9F2; 
+
+    color: black; 
+
+    margin: 30px; 
+
+} 
+
+  
+
+.container { 
+
+    width: 100%; 
+
+} 
+
+  
+
+.card { 
+
+    border-radius: 10px; 
+
+} 
+
+  
+
+.card:nth-child(1) { 
+
+    background-color: #FFE5D9; 
+
+} 
+
+  
+
+.card:nth-child(2) { 
+
+    background-color: #E2F0CB; 
+
+} 
+
+  
+
+.card:nth-child(3) { 
+
+    background-color: #E6E6FA; 
+
+} 
+
+  
+
+button { 
+
+    cursor: pointer; 
+
+} 

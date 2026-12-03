@@ -1,0 +1,169 @@
+<!DOCTYPE html> 
+
+<html> 
+
+<head> 
+
+    <title>Student Registration Form</title> 
+
+  
+
+    <style> 
+
+        h1 { 
+
+            color: darkblue; 
+
+            text-align: center; 
+
+        } 
+
+           </style> 
+
+</head> 
+
+  
+
+<body> 
+
+  
+
+    <h1>Student Registration Form</h1> 
+
+  
+
+    <form> 
+
+  
+
+        Name: 
+
+        <input type="text" name="name" required minlength="3" maxlength="30" pattern="[A-Za-z ]+"> 
+
+        <br><br> 
+
+  
+
+        Father's Name: 
+
+        <input type="text" name="father" required pattern="[A-Za-z ]+"> 
+
+        <br><br> 
+
+  
+
+        Mother's Name: 
+
+        <input type="text" name="mother" required pattern="[A-Za-z ]+"> 
+
+        <br><br> 
+
+  
+
+        Parent's Contact Number: 
+
+        <input type="tel" name="parent_contact" required pattern="[0-9]{10}" maxlength="10"> 
+
+        <br><br> 
+
+  
+
+        Email: 
+
+        <input type="email" name="email" required> 
+
+        <br><br> 
+
+  
+
+        Password: 
+
+        <input type="password" name="password" required minlength="8" maxlength="15"> 
+
+        <br><br> 
+
+  
+
+        Phone Number: 
+
+        <input type="tel" name="phone" required pattern="[0-9]{10}" maxlength="10"> 
+
+        <br><br> 
+
+  
+
+        Age: 
+
+        <input type="number" name="age" min="16" max="30" required> 
+
+        <br><br> 
+
+  
+
+        Gender: 
+
+        <input type="radio" name="gender" value="Male" required> Male 
+
+        <input type="radio" name="gender" value="Female"> Female 
+
+        <input type="radio" name="gender" value="Other"> Other 
+
+        <br><br> 
+
+  
+
+        Hobbies: 
+
+        <input type="checkbox" name="hobby" value="Sports"> Sports 
+
+        <input type="checkbox" name="hobby" value="Music"> Music 
+
+        <input type="checkbox" name="hobby" value="Reading"> Reading 
+
+        <br><br> 
+
+  
+
+        Course: 
+
+        <select name="course" required> 
+
+            <option value="">Select Course</option> 
+
+            <option>B.Tech CSE</option> 
+
+            <option>BCA</option> 
+
+            <option>MBA</option> 
+
+            <option>BBA</option> 
+
+        </select> 
+
+        <br><br> 
+
+  
+
+        Address: 
+
+        <br> 
+
+        <textarea name="address" rows="4" cols="30" required minlength="10" maxlength="100"></textarea> 
+
+        <br><br> 
+
+  
+
+        <input type="submit" value="Register"> 
+
+        <input type="reset" value="Reset"> 
+
+  
+
+    </form> 
+
+  
+
+</body> 
+
+</html> 

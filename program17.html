@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Creative Studio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f5f3;
+        }
+        header {
+            background-color: #315b50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+        .card {
+            display: inline-block;
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 8px;
+            transition: transform 0.4s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            border-radius: 6px;
+            transition: transform 0.4s;
+        }
+        .card img:hover {
+            transform: rotate(3deg);
+        }
+        h2 {
+            color: #315b50;
+        }
+        button {
+            background-color: #315b50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.4s;
+        }
+        button:hover {
+            background-color: #c07845;
+            transform: translateY(-3px);
+        }
+        .heading {
+            animation: move 2s infinite alternate;
+        }
+        @keyframes move {
+            from {
+                transform: translateY(0);
+            }
+            to {
+                transform: translateY(-8px);
+            }
+        }
+        footer {
+            background-color: #315b50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="heading">Creative Studio</h1>
+        <p>Explore Art, Ideas and Creativity</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=1" alt="Art">
+            <h2>Art and Design</h2>
+            <p>Explore creative designs and artistic ideas.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=2" alt="Nature">
+            <h2>Nature</h2>
+            <p>Discover the beauty of the natural world.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=3" alt="Technology">
+            <h2>Technology</h2>
+            <p>Learn about modern technology and innovation.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>2026 Creative Studio</p>
+    </footer>
+
+</body>
+</html>
